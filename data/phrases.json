@@ -1,0 +1,184 @@
+{
+  "essential_phrases": [
+    {
+      "id": 1,
+      "phrase": "What's up?",
+      "meaning": "How are you? / What's happening? (casual greeting)",
+      "usage": "Use with friends or people your age. Never in formal settings.",
+      "response": "Not much, just chilling. You?",
+      "example": "Hey Sarah! What's up? Haven't seen you in ages!",
+      "level": "beginner"
+    },
+    {
+      "id": 2,
+      "phrase": "I'm good, thanks. How about you?",
+      "meaning": "Polite response to 'How are you?'",
+      "usage": "Works in any situation — formal or casual.",
+      "response": "I'm doing well, thank you!",
+      "example": "— How are you? — I'm good, thanks. How about you?",
+      "level": "beginner"
+    },
+    {
+      "id": 3,
+      "phrase": "Could you say that again, please?",
+      "meaning": "A polite way to ask someone to repeat themselves",
+      "usage": "Essential when you don't understand. Always better than nodding and pretending!",
+      "response": "Of course! I said...",
+      "example": "Sorry, there's a lot of noise in here. Could you say that again, please?",
+      "level": "beginner"
+    },
+    {
+      "id": 4,
+      "phrase": "I was wondering if...",
+      "meaning": "A polite way to make a request or ask a question",
+      "usage": "Great for professional emails, meetings, or asking favors.",
+      "response": "Sure, I'd be happy to help!",
+      "example": "I was wondering if you could review my presentation before Friday.",
+      "level": "intermediate"
+    },
+    {
+      "id": 5,
+      "phrase": "That makes sense.",
+      "meaning": "I understand what you're saying / I agree with your logic",
+      "usage": "Shows you're actively listening. Use in meetings, conversations, anywhere.",
+      "response": "Great, glad we're on the same page!",
+      "example": "— We need to finish before the client arrives. — That makes sense, I'll start right away.",
+      "level": "beginner"
+    },
+    {
+      "id": 6,
+      "phrase": "To be honest...",
+      "meaning": "I'm going to tell you my real opinion now",
+      "usage": "Signals you're being genuine. Great for giving honest feedback diplomatically.",
+      "response": "I appreciate your honesty.",
+      "example": "To be honest, I think the first design was better than the new one.",
+      "level": "intermediate"
+    },
+    {
+      "id": 7,
+      "phrase": "Let me get this straight...",
+      "meaning": "Let me make sure I understand correctly",
+      "usage": "Use when you want to confirm details. Shows you're paying attention.",
+      "response": "Yes, that's exactly right!",
+      "example": "Let me get this straight — you want the report by Monday, not Friday?",
+      "level": "intermediate"
+    },
+    {
+      "id": 8,
+      "phrase": "I'll keep that in mind.",
+      "meaning": "I will remember what you said",
+      "usage": "Polite way to acknowledge advice or feedback without committing to follow it.",
+      "response": "Perfect, thanks for listening!",
+      "example": "— Try using bullet points in your emails. — Great tip, I'll keep that in mind.",
+      "level": "beginner"
+    },
+    {
+      "id": 9,
+      "phrase": "No worries!",
+      "meaning": "It's okay / Don't be concerned (very casual)",
+      "usage": "Common in casual American and Australian English. Friendly and relaxed.",
+      "response": "Thanks for understanding!",
+      "example": "— Sorry I'm late! — No worries! We just started.",
+      "level": "beginner"
+    },
+    {
+      "id": 10,
+      "phrase": "Can I pick your brain?",
+      "meaning": "Can I ask you for your advice or opinion?",
+      "usage": "Informal but professional. Great for networking or asking a mentor for help.",
+      "response": "Sure, what do you want to know?",
+      "example": "Hey, I know you've done this before — can I pick your brain about job interviews?",
+      "level": "intermediate"
+    },
+    {
+      "id": 11,
+      "phrase": "I'm on it.",
+      "meaning": "I'm already working on it / I'll take care of it",
+      "usage": "Shows initiative at work. Much stronger than 'okay' or 'sure'.",
+      "response": "Perfect, let me know if you need help.",
+      "example": "— Can someone send the report to the client? — I'm on it!",
+      "level": "intermediate"
+    },
+    {
+      "id": 12,
+      "phrase": "What do you think?",
+      "meaning": "I'd like to hear your opinion",
+      "usage": "Invites others into the conversation. Shows you value their perspective.",
+      "response": "I think...",
+      "example": "We could launch the product in June or September. What do you think?",
+      "level": "beginner"
+    },
+    {
+      "id": 13,
+      "phrase": "It slipped my mind.",
+      "meaning": "I forgot about it",
+      "usage": "A natural, casual way to admit you forgot. More colorful than just 'I forgot'.",
+      "response": "No problem, just remember next time!",
+      "example": "Oh no, the meeting was today? It completely slipped my mind!",
+      "level": "intermediate"
+    },
+    {
+      "id": 14,
+      "phrase": "I'm looking forward to it.",
+      "meaning": "I'm excited about something in the future",
+      "usage": "Perfect for ending conversations about upcoming events, meetings, or plans.",
+      "response": "Me too! See you then.",
+      "example": "The team dinner is on Thursday! I'm really looking forward to it.",
+      "level": "beginner"
+    },
+    {
+      "id": 15,
+      "phrase": "That's a good point.",
+      "meaning": "What you said is valid and worth considering",
+      "usage": "Acknowledges someone's idea positively. Great in debates or brainstorming.",
+      "response": "Thanks, I was thinking...",
+      "example": "— We should test the app before showing it to the client. — That's a good point, let's set up a test run.",
+      "level": "beginner"
+    },
+    {
+      "id": 16,
+      "phrase": "I can't make it.",
+      "meaning": "I'm unable to attend / I can't come",
+      "usage": "Common and casual way to decline an invitation or cancel plans.",
+      "response": "That's okay, maybe next time!",
+      "example": "Sorry, I can't make it to the party tonight — I have to work late.",
+      "level": "beginner"
+    },
+    {
+      "id": 17,
+      "phrase": "Would you mind...?",
+      "meaning": "A very polite way to make a request",
+      "usage": "More polite than 'Can you...?' — perfect for favors with strangers or bosses.",
+      "response": "Not at all! / Sure, no problem.",
+      "example": "Would you mind moving your bag? I'd like to sit there.",
+      "level": "intermediate"
+    },
+    {
+      "id": 18,
+      "phrase": "Just checking in.",
+      "meaning": "I'm contacting you to see if everything is okay or to get an update",
+      "usage": "Perfect for follow-up emails or messages. Friendly and non-pushy.",
+      "response": "Thanks for checking! Everything's going well.",
+      "example": "Hi Mark, just checking in on the proposal — any updates?",
+      "level": "intermediate"
+    },
+    {
+      "id": 19,
+      "phrase": "You're welcome! / My pleasure.",
+      "meaning": "A response to 'thank you'",
+      "usage": "'My pleasure' sounds more warm and genuine. Use it to make a good impression.",
+      "response": "Thanks so much!",
+      "example": "— Thank you for helping me with that! — My pleasure, anytime!",
+      "level": "beginner"
+    },
+    {
+      "id": 20,
+      "phrase": "I'll get back to you on that.",
+      "meaning": "I'll respond to you later after I have more information",
+      "usage": "Professional and honest. Much better than guessing or giving wrong information.",
+      "response": "Sure, take your time!",
+      "example": "That's a great question. I'll get back to you on that after I check the numbers.",
+      "level": "intermediate"
+    }
+  ]
+}

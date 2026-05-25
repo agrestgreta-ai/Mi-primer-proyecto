@@ -1,0 +1,138 @@
+{
+  "scenarios": {
+    "ordering_food": {
+      "title": "Ordering Food at a New York Restaurant",
+      "setting": "A busy Manhattan diner. You're hungry and it's lunch rush hour.",
+      "vocabulary": ["appetizer", "entree", "side dish", "to go", "check please", "split the bill"],
+      "key_phrases": [
+        "I'd like to order...",
+        "What do you recommend?",
+        "Can I get that to go?",
+        "Is this dish spicy?",
+        "Could I have the check, please?",
+        "Do you have any vegetarian options?"
+      ],
+      "dialogue": {
+        "waiter": "Hi there! Welcome to Joe's Diner. My name's Mike and I'll be taking care of you today. Can I start you off with something to drink?",
+        "you": "Hi! Yes, I'd like a water, please. And actually, could I see the menu again?",
+        "waiter": "Of course! Our specials today are the grilled salmon and the chicken club. What do you recommend? — Oh, you're asking me? Ha! The pastrami sandwich is legendary here.",
+        "you": "I'll go with that then! And can I get a side of fries instead of the salad?",
+        "waiter": "Absolutely. Any allergies I should know about?",
+        "you": "No, I'm good. Oh, and could I get that to go? I have a meeting in 20 minutes.",
+        "waiter": "You got it! I'll have that right out for you."
+      },
+      "slang": {
+        "to go": "American English for 'takeaway' — you want the food to leave with you",
+        "you got it": "New York slang for 'of course' / 'will do'",
+        "legendary": "extremely famous and excellent"
+      },
+      "tips": [
+        "Always say 'please' and 'thank you' — Americans appreciate politeness",
+        "Tipping 18-20% is standard in American restaurants",
+        "It's normal to ask for modifications (no onions, extra sauce, etc.)",
+        "Say 'check' not 'bill' in most American restaurants"
+      ]
+    },
+    "job_interview": {
+      "title": "Job Interview at a Tech Startup",
+      "setting": "A modern office in Brooklyn. The interviewer is casual but professional.",
+      "vocabulary": ["qualifications", "strengths", "weaknesses", "salary expectations", "team player", "remote work"],
+      "key_phrases": [
+        "I'm really excited about this opportunity.",
+        "In my previous role, I...",
+        "My biggest strength is...",
+        "I'm a fast learner.",
+        "What does a typical day look like here?",
+        "I'm open to negotiation."
+      ],
+      "dialogue": {
+        "interviewer": "So, tell me about yourself. We're pretty informal here, so just be yourself.",
+        "you": "Sure! So I've been working in marketing for about three years. In my previous role at a digital agency, I managed social media campaigns for over 15 clients. I love data-driven creative work.",
+        "interviewer": "Nice. What's your biggest weakness? And please don't say 'I work too hard' — we've heard that one a million times.",
+        "you": "Ha, fair enough! Honestly, I sometimes overthink decisions. I've been working on setting deadlines for myself to stop over-analyzing and just move forward.",
+        "interviewer": "I respect that answer. Do you have any questions for us?",
+        "you": "Yes — what does a typical day look like for this role? And what's the team culture like?",
+        "interviewer": "Great questions. We work in two-week sprints, very collaborative. The team is small but mighty."
+      },
+      "slang": {
+        "small but mighty": "small team that achieves big results",
+        "sprints": "short work periods focused on specific goals (tech term)",
+        "informal": "relaxed, not strict about dress code or formality"
+      },
+      "tips": [
+        "Research the company before the interview",
+        "Arrive 5-10 minutes early — never late, never more than 10 min early",
+        "Ask questions — it shows genuine interest",
+        "Send a thank-you email within 24 hours of the interview"
+      ]
+    },
+    "asking_directions": {
+      "title": "Asking for Directions in New York City",
+      "setting": "You're lost in Midtown Manhattan, looking for Grand Central Station.",
+      "vocabulary": ["block", "intersection", "uptown", "downtown", "crosstown", "subway entrance"],
+      "key_phrases": [
+        "Excuse me, could you help me?",
+        "I'm trying to get to...",
+        "How far is it from here?",
+        "Is it within walking distance?",
+        "Should I take the subway?",
+        "Which way is north?"
+      ],
+      "dialogue": {
+        "you": "Excuse me! Sorry to bother you — I'm a bit lost. I'm trying to get to Grand Central Station.",
+        "local": "Oh sure! You're actually pretty close. Head up this street — that's East — for about three blocks, then make a left on 42nd Street. You can't miss it, it's the big beautiful building on the right.",
+        "you": "Three blocks up, then left on 42nd. Got it! Is it within walking distance, or should I take the subway?",
+        "local": "Walking is totally fine — maybe 8 minutes. But if you're in a rush, the 4, 5, or 6 train stops right there.",
+        "you": "Perfect, I'll walk. Thank you so much!",
+        "local": "No problem at all! Welcome to New York!"
+      },
+      "slang": {
+        "you can't miss it": "it's very obvious and easy to find",
+        "totally fine": "completely okay, no problem at all",
+        "in a rush": "in a hurry, short on time",
+        "blocks": "New York uses 'blocks' as a unit of distance — one city block"
+      },
+      "tips": [
+        "In NYC, numbered streets increase as you go uptown (north)",
+        "Avenues run north-south; streets run east-west",
+        "Don't be afraid to stop and ask — New Yorkers are helpful despite their reputation!",
+        "Use the Google Maps offline feature in case you lose signal underground"
+      ]
+    },
+    "work_meeting": {
+      "title": "Participating in a Team Meeting",
+      "setting": "A video call with your international team. You need to share ideas and give feedback.",
+      "vocabulary": ["agenda", "action items", "follow up", "bandwidth", "circle back", "touch base"],
+      "key_phrases": [
+        "I'd like to add something to that...",
+        "Can we table that discussion for now?",
+        "I think we should move forward with...",
+        "Does anyone have concerns about this?",
+        "Let's take this offline.",
+        "Can you walk me through that?"
+      ],
+      "dialogue": {
+        "manager": "Okay team, let's get started. First item on the agenda — the Q3 campaign launch. Who wants to kick us off?",
+        "you": "I can start! So I've been reviewing the data from Q2, and I think we should move forward with the social media-first approach. The engagement rates were 40% higher than the email campaign.",
+        "manager": "That's a good point. Any concerns from the team?",
+        "colleague": "I'm a bit worried about the budget. Do we have the bandwidth to run both channels?",
+        "you": "I hear you. Maybe we can table the email campaign for now and circle back to it in Q4?",
+        "manager": "I like that thinking. Let's put that as an action item — you'll send us a breakdown by Thursday?",
+        "you": "Absolutely, I'm on it."
+      },
+      "slang": {
+        "table that": "postpone the discussion for later (US English — opposite meaning in UK English!)",
+        "bandwidth": "capacity to handle more work (tech/business slang)",
+        "circle back": "return to this topic later",
+        "action item": "a specific task someone is responsible for completing",
+        "kick off": "to start something"
+      },
+      "tips": [
+        "Be concise in meetings — say your point clearly and stop",
+        "Use data to support your ideas ('40% higher' sounds much stronger than 'much better')",
+        "It's okay to say 'Can you clarify that?' if you didn't understand",
+        "Always confirm action items at the end of a meeting"
+      ]
+    }
+  }
+}

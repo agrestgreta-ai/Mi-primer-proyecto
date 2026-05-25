@@ -1,0 +1,121 @@
+{
+  "themes": {
+    "work": {
+      "words": [
+        {
+          "word": "deadline",
+          "definition": "The latest time by which something must be finished",
+          "example": "The deadline for the report is Friday at 5 PM.",
+          "movie_reference": "\"We missed the deadline by two hours.\" — The Devil Wears Prada",
+          "memory_trick": "Dead + line = if you cross this line, your job is DEAD. Don't cross it!"
+        },
+        {
+          "word": "collaborate",
+          "definition": "To work jointly with others on a project",
+          "example": "We need to collaborate with the marketing team on this campaign.",
+          "movie_reference": "\"We collaborated on every decision.\" — The Social Network",
+          "memory_trick": "Co + labor + ate = two people LABORING and then eating lunch together. Team work!"
+        },
+        {
+          "word": "pitch",
+          "definition": "A presentation to sell an idea or product",
+          "example": "She gave a brilliant pitch to the investors and secured the funding.",
+          "movie_reference": "\"Your pitch was perfect.\" — Shark Tank",
+          "memory_trick": "Think of PITCHING a baseball — you throw your idea and hope someone catches it!"
+        },
+        {
+          "word": "negotiate",
+          "definition": "To discuss and reach an agreement",
+          "example": "He successfully negotiated a higher salary during his job interview.",
+          "movie_reference": "\"I don't negotiate.\" — Wolf of Wall Street",
+          "memory_trick": "No + go + she + ate = she ate because the deal was a NO-GO until she WENT BACK."
+        },
+        {
+          "word": "delegate",
+          "definition": "To assign a task to someone else",
+          "example": "A good manager knows how to delegate tasks to the team.",
+          "movie_reference": "\"Delegate, don't micromanage.\" — The Intern",
+          "memory_trick": "DELE + GATE = open the GATE and send the task to DALE (your colleague)!"
+        }
+      ]
+    },
+    "social": {
+      "words": [
+        {
+          "word": "vibe",
+          "definition": "The atmosphere or feeling of a place or person (slang)",
+          "example": "This coffee shop has such a cozy vibe — I love working here.",
+          "movie_reference": "\"I love the vibe in here.\" — Chef (2014)",
+          "memory_trick": "VIBE = Very Interesting But Energetic. Feel it!"
+        },
+        {
+          "word": "hang out",
+          "definition": "To spend time relaxing with friends",
+          "example": "Do you want to hang out this weekend? We could grab some pizza.",
+          "movie_reference": "\"We used to hang out every Friday.\" — Friends (TV show)",
+          "memory_trick": "Picture socks HANGING OUT on a clothesline, chilling. That's what friends do — just hang!"
+        },
+        {
+          "word": "small talk",
+          "definition": "Light, casual conversation about unimportant topics",
+          "example": "I'm not great at small talk, but I always start with the weather.",
+          "movie_reference": "\"Make small talk, then close the deal.\" — Glengarry Glen Ross",
+          "memory_trick": "SMALL = tiny topics. Talk about SMALL things: weather, weekend, food. Never politics!"
+        },
+        {
+          "word": "ghosting",
+          "definition": "Suddenly cutting off all communication without explanation (slang)",
+          "example": "After three great dates, he started ghosting her — no texts, nothing.",
+          "movie_reference": "Used constantly in modern dating shows like Love Is Blind.",
+          "memory_trick": "GHOST = invisible. You become a GHOST — people can't see or hear you anymore!"
+        },
+        {
+          "word": "catch up",
+          "definition": "To talk with someone you haven't seen in a while",
+          "example": "Let's catch up over coffee — it's been months since we last talked!",
+          "movie_reference": "\"We should really catch up sometime.\" — Almost Famous",
+          "memory_trick": "You were BEHIND in the conversation (it happened without you), so you RUN to CATCH UP!"
+        }
+      ]
+    },
+    "travel": {
+      "words": [
+        {
+          "word": "layover",
+          "definition": "A stop between flights during a journey",
+          "example": "I have a 3-hour layover in Chicago before my connecting flight to New York.",
+          "movie_reference": "\"We got stuck in a layover for 12 hours.\" — Up in the Air",
+          "memory_trick": "You LAY OVER (sleep/rest) at the airport OVER your scheduled time. Fun... not really!"
+        },
+        {
+          "word": "jet lag",
+          "definition": "Tiredness caused by traveling across time zones",
+          "example": "After flying from Buenos Aires to Tokyo, my jet lag lasted three days.",
+          "movie_reference": "\"The jet lag is killing me.\" — Lost in Translation",
+          "memory_trick": "JET = airplane, LAG = being slow/delayed. Your BODY is still on the old time zone, it's LAGGING!"
+        },
+        {
+          "word": "backpacking",
+          "definition": "Traveling with minimal luggage, often on a budget",
+          "example": "She spent the summer backpacking through Europe with just one bag.",
+          "movie_reference": "\"We're going backpacking through Southeast Asia.\" — The Beach",
+          "memory_trick": "Everything on your BACK, in a PACK. Simple, free, and your back hurts later!"
+        },
+        {
+          "word": "itinerary",
+          "definition": "A planned route or schedule for a trip",
+          "example": "The travel agent sent us the full itinerary with hotel and tour bookings.",
+          "movie_reference": "\"Stick to the itinerary!\" — Vacation (2015)",
+          "memory_trick": "IT + IN + ERARY = IT's what's IN your travel diary. If it's written, it's the itinerary!"
+        },
+        {
+          "word": "off the beaten path",
+          "definition": "A place that's unusual and not many tourists visit",
+          "example": "We skipped the tourist traps and found a beautiful village off the beaten path.",
+          "movie_reference": "\"Always look for places off the beaten path.\" — Into the Wild",
+          "memory_trick": "Imagine a PATH that's BEATEN down by thousands of tourist feet. Go AWAY from that crowd!"
+        }
+      ]
+    }
+  }
+}
